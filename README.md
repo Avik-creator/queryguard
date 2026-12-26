@@ -5,6 +5,9 @@ speaks the Postgres wire protocol. It estimates what each query will cost before
 it runs and gives every tenant a budget, so one tenant's expensive queries can't
 starve everyone else.
 
+The write-up covers how it was built and what it got wrong along the way:
+[QueryGuard: What a Postgres Proxy Has to Learn](https://avikmukherjee.com/blog/queryguard).
+
 [![QueryGuard in 15 seconds: a rogue tenant's full scan stalls everyone, QueryGuard prices it, and the benchmark's numbers](docs/queryguard.gif)](docs/queryguard.mp4)
 
 *QueryGuard in 15 seconds. The numbers are from `make bench`, below. Select
